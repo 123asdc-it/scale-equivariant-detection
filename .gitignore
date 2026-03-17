@@ -1,0 +1,9 @@
+datasets/
+outputs/
+runs/
+*.pt
+*.pth
+*.npy
+__pycache__/
+*.pyc
+.DS_Store
